@@ -14,3 +14,6 @@ class Task(Base):
     status = Column(String, default="pending")
 
     user_id = Column(Integer, ForeignKey("users.id"))
+    
+    
+    #this is task file
