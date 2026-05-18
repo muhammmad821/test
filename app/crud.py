@@ -30,7 +30,7 @@ def create_user(db: Session, email: str, password: str):
         db.refresh(new_user)
 
         return new_user
-
+#n/////
     except IntegrityError:
         # Step 2: final DB safety net
         db.rollback()
